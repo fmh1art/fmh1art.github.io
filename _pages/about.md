@@ -1,6 +1,7 @@
 ---
 layout: academic
 permalink: /
+redirect_to: https://fmh1art.com/
 title: "Meihao Fan"
 excerpt: "Scalable data synthesis for agent training, embodied data, and world models"
 author_profile: true
