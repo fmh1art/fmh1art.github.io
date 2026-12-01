@@ -70,7 +70,7 @@ I am seeking a **Summer 2027 U.S. research internship** in embodied AI data, wor
 
 ### EvoCost & SkillAdam: Agent Self-Evolution
 
-**ICLR 2027 submissions** · EvoCost: Lead, First Author · SkillAdam: Co-author
+EvoCost: Lead, First Author · SkillAdam: Co-author
 
 - **EvoCost:** Developed harness evolution that mines avoidable interactions from trajectory dependency graphs and validates updates to instructions, skills, tools, and executor logic with a fixed backbone model.
 - **SkillAdam:** Co-authored skill optimization with persistent issue memory and adaptive edit budgets; reduced optimization tokens by **67.3%** versus SkillOpt on DeepPlanning, with test accuracy improving from 21.7% to 28.3%.
@@ -100,11 +100,11 @@ I am seeking a **Summer 2027 U.S. research internship** in embodied AI data, wor
 
 ## Manuscripts
 
-- **Meihao Fan**, Shaolei Zhang, Ju Fan, Peng Li, Jie Song, Jianjun Chen. EvoCost: Harness Self-Evolution for Cost-Efficient LLM Agents **Under Review at ICLR 2027**.
+- **Meihao Fan**, Shaolei Zhang, Ju Fan, Peng Li, Jie Song, Jianjun Chen. EvoCost: Harness Self-Evolution for Cost-Efficient LLM Agents.
 
-- Gaoyuan Li, **Meihao Fan**, Yizhe Liu, Shaolei Zhang, Ju Fan, Siyi Wang, Jiaheng Hou, Xudong Weng, Honghan Tian, Zang Li. SkillAdam: Stable and Efficient Skill Evolution for Agents **Under Review at ICLR 2027**. [Preprint](https://arxiv.org/abs/2609.08944) · [Code](https://github.com/ruc-datalab/SkillAdam)
+- Gaoyuan Li, **Meihao Fan**, Yizhe Liu, Shaolei Zhang, Ju Fan, Siyi Wang, Jiaheng Hou, Xudong Weng, Honghan Tian, Zang Li. SkillAdam: Stable and Efficient Skill Evolution for Agents. [Preprint](https://arxiv.org/abs/2609.08944) · [Code](https://github.com/ruc-datalab/SkillAdam)
 
-- Yuxin Zhang, Ju Fan, **Meihao Fan**, Shaolei Zhang, ... Multi-Agent World: Scaling Multi-Agent Orchestration Training via Recursive Environment Improvement **Under Review at ICLR 2027**.
+- Yuxin Zhang, Ju Fan, **Meihao Fan**, Shaolei Zhang, ... Multi-Agent World: Scaling Multi-Agent Orchestration Training via Recursive Environment Improvement.
 
 ## Technical Skills & Research Interests
 

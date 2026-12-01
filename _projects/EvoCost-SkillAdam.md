@@ -1,12 +1,10 @@
 ---
 collection: projects
 title: 'EvoCost & SkillAdam: Agent Self-Evolution'
-excerpt: 'EvoCost: Lead, First Author · SkillAdam: Co-author. ICLR 2027 submissions.'
+excerpt: 'EvoCost: Lead, First Author · SkillAdam: Co-author.'
 ---
 
 ## EvoCost & SkillAdam: Agent Self-Evolution
-
-**ICLR 2027 submissions**
 
 EvoCost: Lead, First Author · SkillAdam: Co-author
 

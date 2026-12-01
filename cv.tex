@@ -1,272 +1,147 @@
-% Meihao Fan | Research internship CV | September 2026
-% Compile: pdflatex Meihao_Fan_CV_Data_Synthesis_2027.tex
-% Employment dates and project leadership follow the candidate's supplied CV.
-% Project dates are omitted where the timing of the final paper is uncertain.
-% SkillAdam bibliographic information follows the September 2026 public preprint.
-% ICLR 2027 submission statuses are candidate-provided.
-
 \documentclass[a4paper,10pt]{article}
 \usepackage[T1]{fontenc}
 \usepackage{mathpazo}
 \usepackage[margin=1.45cm,top=1.15cm,bottom=1.25cm]{geometry}
 \usepackage{xcolor,enumitem,titlesec,tabularx,fancyhdr,microtype,needspace}
 \usepackage[colorlinks=true,urlcolor=navy,linkcolor=navy]{hyperref}
-
 \definecolor{navy}{RGB}{24,49,78}
 \definecolor{muted}{RGB}{75,82,90}
 \urlstyle{same}
-
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
 \setlength{\tabcolsep}{0pt}
 \setlength{\emergencystretch}{1.4em}
-
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
-\fancyfoot[L]{\scriptsize\color{muted}Meihao Fan\quad |\quad Research Internship, Summer 2027}
+\fancyfoot[L]{\scriptsize\color{muted}Meihao Fan}
 \fancyfoot[R]{\scriptsize\color{muted}\thepage}
 \setlength{\footskip}{16pt}
-
 \titleformat{\section}{\color{navy}\large\bfseries}{}{0pt}{}[\vspace{1pt}\titlerule]
 \titlespacing*{\section}{0pt}{7pt}{4pt}
-
-\setlist[itemize]{
-  leftmargin=12pt,
-  label=\textbullet,
-  itemsep=1.5pt,
-  topsep=2pt,
-  parsep=0pt,
-  partopsep=0pt
-}
-
+\setlist[itemize]{leftmargin=12pt,label=\textbullet,itemsep=1.5pt,topsep=2pt,parsep=0pt,partopsep=0pt}
 \newcommand{\entry}[4]{%
   \needspace{3\baselineskip}
   \begin{tabularx}{\linewidth}{@{}Xr@{}}
   \textbf{#1} & {\small #2}\\
   {\small #3} & {\small\color{muted}#4}
-  \end{tabularx}\par
-}
-
+  \end{tabularx}\par}
 \newcommand{\project}[3]{%
   \needspace{5\baselineskip}\vspace{3pt}
   \begin{tabularx}{\linewidth}{@{}Xr@{}}
   \textbf{#1} & {\small\color{navy}#2}
   \end{tabularx}\par
-  {\small\itshape\color{muted}#3}\par
-}
-
+  {\small\itshape\color{muted}#3}\par}
 \newcommand{\pub}[4]{\item #1. \textit{#2}. \textbf{#3}.\ #4}
-\newcommand{\pubq}[4]{\item #1. \textit{#2} \textbf{#3}.\ #4}
-
 \begin{document}
-
 \fontsize{10}{11.8}\selectfont
-
 \begin{center}
   {\fontsize{25}{28}\selectfont\bfseries\color{navy}Meihao Fan}\\[3pt]
   \href{mailto:fmh1art@ruc.edu.cn}{fmh1art@ruc.edu.cn}\quad|\quad
   +86-198-0038-5890\quad|\quad
-  \href{https://fmh1art.github.io}{fmh1art.github.io}\\[2pt]
+  \href{https://fmh1art.com/}{fmh1art.com}\\[2pt]
   \href{https://scholar.google.com/citations?user=BK058ZoAAAAJ}{Google Scholar}\quad|\quad
   \href{https://github.com/fmh1art}{GitHub}\quad|\quad
   \href{https://www.linkedin.com/in/meihao-fan-49b984422}{LinkedIn}\\[4pt]
-  {\small\bfseries Scalable Data Synthesis for Agent Training}\par
-  {\small Summer 2027 U.S. Research Internship\quad|\quad Embodied AI Data, World Models \& Multimodal Agents}
+  {\small\bfseries World Models, Embodied Data \& Self-Improving Agents}
 \end{center}
-
 \vspace{-5pt}
 
-% =========================================================
 \section{Research Summary}
+I am a Ph.D. student at Renmin University of China studying how training data and interaction feedback improve agents.
+My earlier work develops task synthesis and execution-verified trajectories for training data-science agents.
+My current work connects world-model evaluation with the collection of first-person interaction data for training.
 
-Ph.D. student at Renmin University of China researching
-\textbf{scalable data synthesis for agent training}.
-I develop methods for \textbf{task generation, interaction-trajectory synthesis, and execution-based data verification},
-and use the resulting data for curriculum learning and multi-turn reinforcement learning.
-My work connects data construction to measurable improvements in agent capability and generalization.
-I am extending this research to \textbf{embodied data curation, action-conditioned world models, and evaluation-driven data evolution}.
-
-% =========================================================
 \section{Education}
-
 \entry{Renmin University of China}{Sept 2023 -- Expected June 2028}
-{Ph.D. in Computer Application Technology; Advisors: Prof. Ju Fan and Prof. Xiaoyong Du}
-{Beijing, China}
-
-{\small National Scholarship (2025): the college's only second-year Ph.D. recipient.}
-\par\vspace{3pt}
-
+{Ph.D. in Computer Application Technology; Advisors: Ju Fan and Xiaoyong Du}{Beijing, China}
+{\small National Scholarship (2025); the college's only second-year Ph.D. recipient.}\par\vspace{3pt}
 \entry{Chongqing Jiaotong University}{Sept 2019 -- June 2023}
-{B.S. in Computer Science and Technology; GPA: 4.31/5.00}
-{Chongqing, China}
+{B.S. in Computer Science and Technology; GPA: 4.31/5.00}{Chongqing, China}
+{\small National Scholarship (2023); Mingde Scholarship Nomination Award (university top 20).}
 
-{\small National Scholarship (2023): the college's only recipient; Mingde Scholarship Nomination Award (university top 20).}
-
-% =========================================================
 \section{Research Experience}
-
 \entry{EvoPhys}{Sept 2026 -- Present}
 {Research Intern, World Models}{Beijing, China}
 \begin{itemize}
-  \item Lead research on \textbf{world model training}, spanning interactive-memory evaluation, scalable multimodal data annotation, and evaluation-driven recursive self-improvement (RSI).
+  \item Co-led World Engine 0.5 development and led evaluation of action following, interaction physics, and state memory. Built a 53-task memory benchmark with 1,947 evaluation instances.
+  \item Designed the egocentric data pipeline from collection to annotation, bringing new data requests into training within two days. Lead the ongoing effort to use benchmark failures to guide the next collection cycle.
 \end{itemize}
-
 \entry{ByteDance}{March 2025 -- June 2026}
 {Research Intern, LLM Agent Systems \& Reinforcement Learning}{Beijing, China}
 \begin{itemize}
-  \item Led DeepPrep, covering synthetic training tasks, an executable data-preparation environment, and progressive SFT/RL; led research on agent harness self-evolution from execution trajectories.
+  \item Led DeepPrep, from executable task synthesis to SFT/RL training, and EvoCost, which improves agent execution frameworks using feedback from execution trajectories.
 \end{itemize}
-
 \entry{Renmin University of China}{Sept 2023 -- March 2025}
 {Research Assistant}{Beijing, China}
 \begin{itemize}
-  \item Led AutoPrep and BATCHER research on task-aware data preparation, multi-agent orchestration, demonstration selection, and cost-efficient LLM inference.
+  \item Led AutoPrep and BATCHER, studying question-aware data preparation, multi-agent execution, demonstration selection, and efficient LLM inference.
 \end{itemize}
 
-% =========================================================
 \section{Selected Research Projects}
-
-\project{DeepAnalyze: Scalable Training-Trajectory Synthesis}{ICML 2026}
-{Project Lead\quad|\quad Synthetic data, quality filtering, curriculum learning, agentic RL}
-
+\project{DeepAnalyze: Training Data for Data-Science Agents}{ICML 2026}
+{Project Lead\quad|\quad \href{https://github.com/ruc-datalab/DeepAnalyze}{Code}}
 \begin{itemize}
-  \item Developed \textbf{data-grounded trajectory synthesis} for DeepAnalyze-8B, combining teacher-distilled reasoning and environment-generated interactions in the \textbf{DataScience-Instruct-500K} training corpus.
-  \item Built a \textbf{questioner--solver--inspector} pipeline: generate tasks and acceptance criteria from real data, execute multi-turn solutions, and filter trajectories using interaction checks and resulting environment changes.
-  \item Implemented a curriculum from single-skill SFT to multi-skill cold-start training and \textbf{GRPO}, using approximately 470K, 20K, and 15K samples, respectively.
-  \item Evaluated on \textbf{12 benchmarks}; achieved \textbf{38.88\% on DABStep} and \textbf{61.7\% on DS-1000}, versus 15.34\% and 54.8\% for the single-ability training variant.
+  \item Built \textbf{DataScience-Instruct-500K}, combining teacher-distilled reasoning with environment-generated interactions. A questioner--solver--inspector pipeline generates tasks from real data, executes solutions, and filters trajectories against acceptance criteria and environment changes.
+  \item Trained DeepAnalyze-8B through single-skill SFT, multi-skill cold starts, and GRPO. Across \textbf{12 benchmarks}, achieved \textbf{38.88\% on DABStep} and \textbf{61.7\% on DS-1000}, compared with 15.34\% and 54.8\% for the single-skill training variant.
 \end{itemize}
-
 \project{DeepPrep: Verifiable Task Synthesis for Agent Training}{VLDB 2026}
-{Project Lead; First Author\quad|\quad Executable supervision, reversible corruption, multi-turn RL}
-
+{Project Lead; First Author\quad|\quad \href{https://github.com/ruc-datalab/DeepPrep}{Code}}
 \begin{itemize}
-  \item Designed a synthesis method that converts SQL workloads into \textbf{source tables, target specifications, and executable pipelines}; adds \textbf{reversible noise} and verifies recovery to preserve task solvability.
-  \item Constructed \textbf{6,788 training tasks}, with pipelines spanning \textbf{31 operator types} and up to \textbf{28 steps}; trained agents through operator-level SFT, verified reasoning trajectories, and GRPO with hybrid rewards.
-  \item Synthetic training data improved \textbf{out-of-domain accuracy by 37.0 percentage points} over Parrot training on Synth-Bird (Qwen3-8B, data ablation); tree-based execution supports backtracking and pipeline repair.
+  \item Converted SQL workloads into source tables, target specifications, and executable pipelines; introduced reversible corruption and verified recovery to keep synthesized tasks solvable.
+  \item Constructed \textbf{6,788 training tasks} spanning \textbf{31 operator types} and up to \textbf{28 steps}, then trained with operator-level SFT, verified reasoning trajectories, and multi-turn GRPO.
+  \item Improved out-of-domain accuracy by \textbf{37.0 percentage points} over Parrot training on Synth-Bird in the Qwen3-8B data ablation; tree-based execution supports backtracking and pipeline repair.
+\end{itemize}
+\project{EvoCost \& SkillAdam: Agent Self-Evolution}{}
+{EvoCost: Project Lead, First Author\quad|\quad SkillAdam: Co-author}
+\begin{itemize}
+  \item \textbf{EvoCost:} Mined avoidable interactions from trajectory dependency graphs and validated changes to instructions, skills, tools, and execution logic while keeping the backbone model fixed.
+  \item \textbf{SkillAdam:} Co-developed skill optimization with persistent issue memory and adaptive edit budgets; used \textbf{67.3\% fewer optimization tokens} than SkillOpt on DeepPlanning, with test accuracy rising from 21.7\% to 28.3\%.
+\end{itemize}
+\project{Earlier Work: Data Preparation and Benchmark Construction}{VLDB / ICML / ICDE}
+{AutoPrep / BATCHER: Project Lead, First Author\quad|\quad CoDA-Bench / TACO: Co-author}
+\begin{itemize}
+  \item \textbf{AutoPrep / BATCHER:} Developed tool-augmented data preparation and cost-aware demonstration selection. AutoPrep improved NL2SQL accuracy by 12.22/13.23 points on WikiTQ/TabFact, averaged across backbones; BATCHER reduced API cost by 4--7$\times$ across eight entity-resolution datasets.
+  \item \textbf{CoDA-Bench / TACO:} Co-authored benchmarks with executable validation: 1,009 data-intensive coding tasks from 31 communities, and 1,500 expert-annotated plus 13,000 synthetic NL--SQL pairs, respectively.
 \end{itemize}
 
-\project{Interactive Memory \& Recursive Self-Improvement (RSI) for World Models}{Ongoing}
-{Project Lead\quad|\quad World model evaluation, scalable data curation, training, self-improvement}
-
-\begin{itemize}
-  \item Proposed an \textbf{interactive-memory benchmark for action-conditioned world models}, formalizing memory through \textbf{Encoding, Maintain, Update, and Read} and evaluating reactive response, memory persistence, and memory plasticity across temporal-retention and interference settings.
-
-  \item Built an automated \textbf{Isaac Sim} evaluation pipeline with programmatically generated cases and ground-truth state supervision; reproduced and evaluated \textbf{nine representative world models}, including Ctrl-World, WorldMem, iVideoGPT, HyDRA, and Oasis, under a unified evaluation protocol.
-
-  \item Built a \textbf{fully automated multimodal annotation system} for world-model training, covering atomic action segmentation, semantic and object-interaction labels, object-state changes, camera pose, and 3D hand motion; supports \textbf{100+ videos concurrently} at approximately \textbf{\$40 API cost per raw video hour}, with annotation quality validated through manual audits.
-
-  \item Developing a \textbf{Recursive Self-Improvement} pipeline linking data annotation, training-recipe construction, distributed training, evaluation, and recipe refinement; uses model weaknesses to drive hard-example mining, curriculum construction, active data selection, and data-mixture optimization.
-\end{itemize}
-
-% \newpage
-
-% =========================================================
-\section{Additional Research Projects}
-
-\project{CoDA-Bench \& TACO: Scalable, Verifiable Task Construction}{ICML / VLDB 2026}
-{Co-author\quad|\quad Task synthesis, execution verification, difficulty refinement}
-
-\begin{itemize}
-  \item \textbf{CoDA-Bench:} Co-authored a benchmark of \textbf{1,009 tasks across 31 data communities}, built from executable notebook solutions through task reconstruction, adversarial refinement, and human verification.
-  \item \textbf{TACO:} Co-authored a benchmark combining \textbf{1,500 expert-annotated} and \textbf{13,000 synthetic} NL--SQL pairs, using query-structure sampling, schema-constrained generation, and quality checks.
-\end{itemize}
-
-\project{EvoCost \& SkillAdam: Agent Self-Evolution}{ICLR 2027 submissions}
-{EvoCost: Lead, First Author\quad|\quad SkillAdam: Co-author}
-
-\begin{itemize}
-  \item \textbf{EvoCost:} Developed harness evolution that mines avoidable interactions from trajectory dependency graphs and validates updates to instructions, skills, tools, and executor logic with a fixed backbone model.
-  \item \textbf{SkillAdam:} Co-authored skill optimization with persistent issue memory and adaptive edit budgets; reduced optimization tokens by \textbf{67.3\%} versus SkillOpt on DeepPlanning, with test accuracy improving from 21.7\% to 28.3\%.
-\end{itemize}
-
-\project{AutoPrep \& BATCHER: Task-Aware Data Preparation}{VLDB 2025 / ICDE 2024}
-{Project Lead; First Author\quad|\quad Data transformation, demonstration selection, inference efficiency}
-
-\begin{itemize}
-  \item \textbf{AutoPrep:} Developed Chain-of-Clauses planning and tool-augmented execution; improved NL2SQL accuracy by \textbf{12.22 / 13.23 points} on WikiTQ / TabFact, averaged across evaluated backbones.
-  \item \textbf{BATCHER:} Developed coverage-based demonstration selection and token-aware batch allocation; batch prompting reduced API cost by \textbf{4--7$\times$} versus standard prompting across eight ER datasets.
-\end{itemize}
-
-% =========================================================
 \section{Publications}
-
 \begin{enumerate}[leftmargin=15pt,label={[\arabic*]},itemsep=3pt,topsep=1pt,parsep=0pt]
-
-\pub{\textbf{Meihao Fan}, Ju Fan, Yuxin Zhang, Shaolei Zhang, Xiaoyong Du, Jie Song, Peng Li, Fuxin Jiang, Tieying Zhang, Jianjun Chen}
+\pub{\textbf{Meihao Fan}, Ju Fan, Yuxin Zhang, et al.}
 {DeepPrep: An LLM-Powered Agentic System for Autonomous Data Preparation}
-{VLDB 2026}
-{\href{https://www.vldb.org/pvldb/vol19/p3371-fan.pdf}{Paper}}
-
-\pub{\textbf{Meihao Fan}, Ju Fan, Nan Tang, Lei Cao, Guoliang Li, Xiaoyong Du}
-{AutoPrep: Natural Language Question-Aware Data Preparation with a Multi-Agent Framework}
-{VLDB 2025}
-{\href{https://www.vldb.org/pvldb/vol18/p3504-fan.pdf}{Paper}}
-
-\pub{\textbf{Meihao Fan}, Xiaoyue Han, Ju Fan, Chengliang Chai, Nan Tang, Guoliang Li, Xiaoyong Du}
-{Cost-Effective In-Context Learning for Entity Resolution: A Design Space Exploration}
-{ICDE 2024}
-{\href{https://fmh1art.github.io/files/BatchER-ICDE2024.pdf}{Paper}}
-
-\pub{Shaolei Zhang, Ju Fan, \textbf{Meihao Fan}, Guoliang Li, Xiaoyong Du}
+{VLDB 2026}{\href{https://www.vldb.org/pvldb/vol19/p3371-fan.pdf}{Paper}}
+\pub{Shaolei Zhang, Ju Fan, \textbf{Meihao Fan}, et al.}
 {DeepAnalyze: Agentic Large Language Models for Autonomous Data Science}
-{ICML 2026}
-{\href{https://arxiv.org/abs/2510.16872}{Paper}\;|\;\href{https://github.com/ruc-datalab/DeepAnalyze}{Code}}
-
-\pub{Yuxin Zhang, \textbf{Meihao Fan}, Ju Fan, Mingyang Yi, Yuyu Luo, Jian Tan, Guoliang Li}
+{ICML 2026}{\href{https://arxiv.org/abs/2510.16872}{Paper}}
+\pub{Yuxin Zhang, \textbf{Meihao Fan}, Ju Fan, et al.}
 {Reward-SQL: Boosting Text-to-SQL via Stepwise Execution-Aware Reasoning and Process-Supervised Rewards}
-{SIGMOD 2026}
-{\href{https://arxiv.org/abs/2505.04671}{Paper}}
-
-\pubq{Yuxin Zhang, Ju Fan, \textbf{Meihao Fan}, Shaolei Zhang, Xiaoyong Du}
+{SIGMOD 2026}{\href{https://arxiv.org/abs/2505.04671}{Paper}}
+\pub{Yuxin Zhang, Ju Fan, \textbf{Meihao Fan}, et al.}
 {CoDA-Bench: Can Code Agents Handle Data-Intensive Tasks?}
-{ICML 2026}
-{\href{https://arxiv.org/abs/2606.15300}{Paper}}
-
-\pub{Chao Deng, Ju Fan, Yuyu Luo, Qinliang Xue, \textbf{Meihao Fan}, Yuxin Zhang, Min Zhang, Xiaofeng Jia, Jing Zhang, Xiaoyong Du}
+{ICML 2026}{\href{https://arxiv.org/abs/2606.15300}{Paper}}
+\pub{Chao Deng, Ju Fan, Yuyu Luo, Qinliang Xue, \textbf{Meihao Fan}, et al.}
 {TACO: A Benchmark for Open-Domain Text-to-SQL with Ambiguous and Cross-Database Queries}
-{VLDB 2026}
-{\href{https://arxiv.org/abs/2606.14201}{Paper}}
-
+{VLDB 2026}{\href{https://arxiv.org/abs/2606.14201}{Paper}}
+\pub{\textbf{Meihao Fan}, Ju Fan, Nan Tang, et al.}
+{AutoPrep: Natural Language Question-Aware Data Preparation with a Multi-Agent Framework}
+{VLDB 2025}{\href{https://www.vldb.org/pvldb/vol18/p3504-fan.pdf}{Paper}}
+\pub{\textbf{Meihao Fan}, Xiaoyue Han, Ju Fan, et al.}
+{Cost-Effective In-Context Learning for Entity Resolution: A Design Space Exploration}
+{ICDE 2024}{\href{https://fmh1art.github.io/files/BatchER-ICDE2024.pdf}{Paper}}
 \end{enumerate}
 
-% =========================================================
 \section{Manuscripts}
-
 \begin{enumerate}[leftmargin=18pt,label={[U\arabic*]},itemsep=3pt,topsep=1pt,parsep=0pt]
-
-\pub{\textbf{Meihao Fan}, Shaolei Zhang, Ju Fan, Peng Li, Jie Song, Jianjun Chen}
-{EvoCost: Harness Self-Evolution for Cost-Efficient LLM Agents}
-{Under Review at ICLR 2027}
-{}
-
-\pub{Gaoyuan Li, \textbf{Meihao Fan}, Yizhe Liu, Shaolei Zhang, Ju Fan, Siyi Wang, Jiaheng Hou, Xudong Weng, Honghan Tian, Zang Li}
-{SkillAdam: Stable and Efficient Skill Evolution for Agents}
-{Under Review at ICLR 2027}
-{\href{https://arxiv.org/abs/2609.08944}{Preprint}\;|\;\href{https://github.com/ruc-datalab/SkillAdam}{Code}}
-
-
-\pub{Yuxin Zhang, Ju Fan, \textbf{Meihao Fan}, Shaolei Zhang, ...}
-{Multi-Agent World: Scaling Multi-Agent Orchestration Training via Recursive Environment Improvement}
-{Under Review at ICLR 2027}
-{}
+\item \textbf{Meihao Fan}, Shaolei Zhang, Ju Fan, et al.. \textit{EvoCost: Harness Self-Evolution for Cost-Efficient LLM Agents}.
+\item Gaoyuan Li, \textbf{Meihao Fan}, Yizhe Liu, et al.. \textit{SkillAdam: Stable and Efficient Skill Evolution for Agents}. \href{https://arxiv.org/abs/2609.08944}{Preprint}\;|\;\href{https://github.com/ruc-datalab/SkillAdam}{Code}
+\item Yuxin Zhang, Ju Fan, \textbf{Meihao Fan}, et al.. \textit{Multi-Agent World: Scaling Multi-Agent Orchestration Training via Recursive Environment Improvement}.
+\item \textbf{Meihao Fan}, Jiaming Wang, et al. \textit{LotusTea-Bench: Benchmarking Interaction-Induced State Memory in Video World Models}.
+\item Yijie Xu, \ldots, \textbf{Meihao Fan}, \ldots, Shanghang Zhang. \textit{Worlds That Remember: Persistent Memory for Interactive World Models}.
+\item Weimin Ouyang, \ldots, \textbf{Meihao Fan}, \ldots, Shanghang Zhang. \textit{RoboExam: A Shared-Task Benchmark for Robotic Components and Systems}.
 \end{enumerate}
 
-% =========================================================
-\section{Technical Skills \& Research Interests}
-
-\textbf{Data:}
-Task and trajectory synthesis, execution-based verification, quality filtering, demonstration selection.\\
-
-\textbf{Training:}
-Supervised fine-tuning, GRPO, multi-turn RL, curriculum learning, reward modeling.\\
-
-\textbf{Tools:}
-Python, PyTorch, Transformers, vLLM.\quad
-\textbf{Languages:}
-Chinese (native), English (professional).\\
-
-\textbf{Research interests:}
-Synthetic data for agents; embodied data; world models; multimodal agents; self-improving systems.
-
+\section{Technical Skills}
+\textbf{Methods:} Task and trajectory synthesis, data filtering, SFT, GRPO, multi-turn RL, curriculum learning, world-model evaluation.\\
+\textbf{Tools:} Python, PyTorch, Transformers, vLLM, Isaac Sim.\quad
+\textbf{Languages:} Chinese (native), English (professional).
 \end{document}
